@@ -1,0 +1,8 @@
+name: AnkaBWGenerator
+version: 1.0
+main: tr.anka.AnkaBWGenerator
+api-version: '1.21'
+softdepend: [BedWarsTR]
+commands:
+  bwolustur:
+    description: Hypixel tarzinda tam BedWars haritasi ve arenasi insa eder
